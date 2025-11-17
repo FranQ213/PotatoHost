@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 217.11.132.151
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1757004054285
+  login: 1757003660255
+money: '0'
+logoutlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 368.22759739740627
+  y: 241.6255346562845
+  z: -1027.694497452384
+  yaw: 92.33895874023438
+  pitch: 13.500046730041504
+last-account-name: FranQ213
+lastlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 336.1791334029919
+  y: 258.9999443659298
+  z: -1048.699999988079
+  yaw: 172.73033142089844
+  pitch: 7.349921703338623

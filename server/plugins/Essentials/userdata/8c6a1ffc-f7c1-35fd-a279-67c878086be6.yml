@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1737818236156
+  login: 1737818185668
+money: '0'
+last-account-name: Basia213
+logoutlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 374.19999998807907
+  y: 241.5
+  z: -1022.1594746160719
+  yaw: -96.75054931640625
+  pitch: 16.35003662109375

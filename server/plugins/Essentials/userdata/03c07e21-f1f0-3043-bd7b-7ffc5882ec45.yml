@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1737642506158
+  login: 1737642501260
+money: '0'
+last-account-name: makspawers
+logoutlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 374.4258333959624
+  y: 242.0
+  z: -1022.899387886368
+  yaw: -62.23320770263672
+  pitch: 16.200035095214844
+lastlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 385.38563030107724
+  y: 71.0746812630193
+  z: -1116.300000011921
+  yaw: 147.299560546875
+  pitch: 17.699926376342773

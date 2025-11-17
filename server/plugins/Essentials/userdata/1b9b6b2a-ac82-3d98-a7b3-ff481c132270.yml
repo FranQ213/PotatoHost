@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1737381093147
+  login: 1737381006350
+money: '0'
+last-account-name: sikrek
+logoutlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 398.4557242564808
+  y: 72.0
+  z: -1076.300000011921
+  yaw: -38.55998992919922
+  pitch: 0.8747857809066772

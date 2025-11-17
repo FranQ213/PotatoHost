@@ -1,0 +1,133 @@
+# Citizens NPC Storage
+
+last-created-npc-id: 0
+npc:
+  '0':
+    name: '&bBed Wars'
+    uuid: 111ab8d0-006b-45fd-b91b-3a657824b142
+    traits:
+      commandtrait:
+        commands:
+          '0':
+            command: /browser join ivory-syria
+            hand: BOTH
+            player: false
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            gn: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+          '1':
+            command: /browser join ivory-syria
+            hand: BOTH
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            gn: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+          '2':
+            command: browser join ivory-syria
+            hand: BOTH
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            gn: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+          '3':
+            command: sudo <p> browser join ivory-syria
+            hand: RIGHT
+            player: false
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            gn: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+          '4':
+            command: sudo <p> browser join ivory-syria
+            hand: RIGHT
+            player: false
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            gn: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+          '5':
+            command: sudo <p> browser join ivory-syria
+            hand: RIGHT
+            player: false
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            gn: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+          '6':
+            command: sudo <p> browser join ivory-syria
+            hand: RIGHT
+            player: false
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            gn: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+        cost: -1.0
+        executionMode: LINEAR
+        experienceCost: -1
+        hideErrorMessages: false
+        persistSequence: false
+        temporaryPermissionsDuration: 0
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      skintrait:
+        fetchDefaultSkin: true
+        updateSkins: false
+      spawned: true
+      type: PLAYER
+      owner:
+        uuid: 2cfbfe4c-a107-3b27-a53b-e349c29fdcea
+      location:
+        bodyYaw: 95.02179
+        worldid: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+        x: 376.5324
+        y: 242.0
+        z: -1023.5362
+        yaw: 95.0218
+        pitch: 11.2498
+      attributetrait:
+        attributes:
+          minecraft:waypoint_transmit_range: 0.0
+    traitnames: scoreboardtrait,spawned,owner,commandtrait,skintrait,location,inventory,type,attributetrait,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 217.11.132.167
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1756836857041
+  login: 1756836822843
+money: '0'
+last-account-name: Piwko123
+lastlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 370.5
+  y: 77.0
+  z: -1021.5
+  yaw: -119.505859375
+  pitch: 78.7500228881836
+logoutlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 390.5364234240769
+  y: 241.0
+  z: -1029.6417087773962
+  yaw: 53.7508544921875
+  pitch: 0.599908709526062

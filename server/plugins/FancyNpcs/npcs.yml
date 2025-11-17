@@ -1,0 +1,36 @@
+npcs:
+  c820cfdc-a4c0-449b-b5fe-3de8c2a8126f:
+    name: BedWars
+    creator: fc79c3bb-f113-3efa-8b15-4ef20f7925cc
+    displayName: BedWars
+    type: PLAYER
+    location:
+      world: world
+      x: 376.4762130793742
+      y: 242.0
+      z: -1023.4980099905273
+      yaw: 100.37085
+      pitch: -7.6495156
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: browser join gold-sly
+        '2':
+          action: player_command
+          value: /browser join gold-sly
+        '3':
+          action: player_command
+          value: /help

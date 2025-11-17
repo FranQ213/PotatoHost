@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 109.243.144.117
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1756837803920
+  login: 1756836628037
+money: '0'
+last-account-name: lekuszek
+lastlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 46.03972446227929
+  y: 70.54783957414485
+  z: -1259.9939883762092
+  yaw: 42.14368438720703
+  pitch: 17.699626922607422
+logoutlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 196.6763511036129
+  y: 164.7960921056586
+  z: -1051.1201798887196
+  yaw: 168.36080932617188
+  pitch: 8.250185012817383

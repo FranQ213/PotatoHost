@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 217.96.151.230
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1756846143664
+  login: 1756846136928
+money: '0'
+last-account-name: jajo_uwu10
+lastlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 406.5196732948459
+  y: 249.86813552998277
+  z: -1049.276189634339
+  yaw: 119.81787109375
+  pitch: 37.350120544433594
+logoutlocation:
+  world: 7bb2378d-4f18-435e-9ce8-e9559c0dd949
+  world-name: world
+  x: 416.23726641043896
+  y: 264.42969698911213
+  z: -1025.6413842197146
+  yaw: 102.98342895507812
+  pitch: 25.64978790283203

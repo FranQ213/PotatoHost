@@ -1,213 +1,115 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SRV_DIR="server"
+# start.sh - bezpieczna wersja: próba utworzenia swapu (jeśli możliwe),
+# potem uruchomienie Minecraft JVM z -Xmx równym żądaniu lub fallbackiem do dostępnej pamięci.
+# Uruchamiaj w katalogu, w którym jest podkatalog "server" z server.jar
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SRV_DIR="$SCRIPT_DIR/server"
 CONF_FILE="$SRV_DIR/.mcserver.conf"
 USER_AGENT="mc-server-setup/1.0 (https://example.invalid)"
 
-log() { echo -e "$@"; }
+log(){ echo -e "$@"; }
 
-# ====== Instalacja Javy 22 (z fallbackiem na Oracle .deb) ======
-echo "🔍 Sprawdzanie Javy..."
-if java -version 2>&1 | grep -q "22"; then
-    echo "✅ Java 22 już jest zainstalowana."
-else
-    echo "⬇️ Instalacja Java 22 przez apt (openjdk-22-jdk)..."
-    sudo apt update || true
-    if sudo apt install -y openjdk-22-jdk >/dev/null 2>&1; then
-        echo "✅ openjdk-22-jdk zainstalowane przez apt."
-    else
-        echo "⚠️ openjdk-22-jdk nie jest dostępne w apt. Spróbuję zainstalować Oracle JDK 22 (.deb)..."
-        TMP_DEB="jdk22.deb"
-        if wget -q --show-progress "https://download.oracle.com/java/22/archive/jdk-22_linux-x64_bin.deb" -O "$TMP_DEB"; then
-            echo "⬇️ Pobrano jdk22.deb — instaluję..."
-            sudo apt install -y ./"$TMP_DEB"
-            rm -f "$TMP_DEB"
-            if java -version 2>&1 | grep -q "22"; then
-                echo "✅ Java 22 zainstalowana z paczki Oracle."
-            else
-                echo "❌ Po instalacji .deb Java 22 nadal nie wykryta."
-            fi
-        else
-            echo "❌ Nie udało się pobrać Oracle JDK22 .deb automatycznie."
-            echo "   Możesz zainstalować JDK22 ręcznie (Adoptium/Oracle) lub kontynuować z aktualną Javą."
-            read -rp "Kontynuować mimo braku Java22 (użyć dostępnej Javy)? (y/n): " yn
-            if [[ ! "$yn" =~ ^[Yy]$ ]]; then
-                echo "Przerwanie. Zainstaluj Java22 ręcznie i uruchom ponownie."
-                exit 1
-            fi
-        fi
-    fi
-fi
-
-# 🔧 Ustawiam Java 22 jako domyślną jeśli istnieje katalog Oracle
-if [ -d "/usr/lib/jvm/jdk-22-oracle-x64/bin" ]; then
-    echo "🔧 Ustawiam Java 22 jako domyślną..."
-    sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-22-oracle-x64/bin/java 9999
-    sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk-22-oracle-x64/bin/javac 9999
-    sudo update-alternatives --set java /usr/lib/jvm/jdk-22-oracle-x64/bin/java
-    sudo update-alternatives --set javac /usr/lib/jvm/jdk-22-oracle-x64/bin/javac
-fi
-
-# sprawdź jeszcze raz
-java -version
-
-# ====== Upewnij się, że jq jest dostępne (potrzebne do API) ======
-if ! command -v jq >/dev/null 2>&1; then
-  log "⬇️ Instaluję jq (potrzebne do pobierania wersji i serwera) ..."
-  sudo apt update
-  sudo apt install -y jq
-fi
-
-# ====== Przygotuj katalog serwera i plik konfiguracyjny (do pierwszego uruchomienia) ======
 mkdir -p "$SRV_DIR"
-cd "$SRV_DIR"
+cd "$SRV_DIR" || { echo "❌ Nie mogę wejść do $SRV_DIR"; exit 1; }
 
-# funkcje porównania wersji (sort -V)
-version_ge() {
-  # zwraca 0 jeśli $1 >= $2
-  [ "$(printf '%s\n' "$1" "$2" | sort -V | head -n1)" != "$1" ]
-}
-version_le() {
-  # zwraca 0 jeśli $1 <= $2
-  [ "$(printf '%s\n' "$1" "$2" | sort -V | head -n1)" = "$1" ]
-}
+# ===== helpers =====
+get_mem_total_kb()    { awk '/MemTotal/ {print $2; exit}' /proc/meminfo 2>/dev/null || echo 0; }
+get_mem_available_kb(){ awk '/MemAvailable/ {print $2; exit}' /proc/meminfo 2>/dev/null || echo 0; }
+get_swap_total_kb()   { awk '/SwapTotal/ {print $2; exit}' /proc/meminfo 2>/dev/null || echo 0; }
+get_disk_free_kb()    { df --output=avail -k "$SCRIPT_DIR" 2>/dev/null | tail -n1 || echo 0; }
 
-# ====== Pobierz najnowszą stabilną wersję Minecraft (Mojang manifest) ======
-# (skrypt korzysta z launchermeta.mojang.com version_manifest.json)
-LATEST_MC="$(curl -s -A "$USER_AGENT" "https://launchermeta.mojang.com/mc/game/version_manifest.json" | jq -r '.latest.release // empty')"
-if [ -z "$LATEST_MC" ]; then
-  echo "⚠️ Nie udało się pobrać najnowszej wersji Minecraft z Mojang. Ustawiam LATEST_MC na 999 (brak walidacji do góry)."
-  LATEST_MC="999"
+total_kb=$(get_mem_total_kb)
+avail_kb=$(get_mem_available_kb)
+swap_kb=$(get_swap_total_kb)
+disk_free_kb=$(get_disk_free_kb)
+
+total_gb=$(( total_kb / 1024 / 1024 ))
+avail_gb=$(( avail_kb / 1024 / 1024 ))
+swap_gb=$(( swap_kb / 1024 / 1024 ))
+disk_free_gb=$(( disk_free_kb / 1024 / 1024 ))
+[ "$avail_gb" -lt 1 ] && avail_gb=1
+[ "$total_gb" -lt 1 ] && total_gb=1
+
+log "🔎 System: MemTotal=${total_gb}G, MemAvailable=${avail_gb}G, SwapTotal=${swap_gb}G, DiskFree≈${disk_free_gb}G"
+
+# ===== recommended swap heuristic =====
+# Heurystyka: recommended_swap ≈ round(total_gb / 8), min 1GB, max 8GB
+recommended_swap_gb=$(( (total_gb + 4) / 8 ))
+if [ "$recommended_swap_gb" -lt 1 ]; then recommended_swap_gb=1; fi
+if [ "$recommended_swap_gb" -gt 8 ]; then recommended_swap_gb=8; fi
+log "ℹ️ Zalecany swap (heurystyka): ${recommended_swap_gb}G"
+
+# ===== special rule: if total >=15 and no swap -> propose 2G (twoja prośba) =====
+DEFAULT_SWAP_FOR_15GB=2
+if [ "$total_gb" -ge 15 ] && [ "$swap_gb" -eq 0 ]; then
+  propose_gb=$DEFAULT_SWAP_FOR_15GB
+  log "⚠️ System ma >=15GB RAM i brak swapu. Proponuję utworzyć swap ${propose_gb}G (specjalna reguła)."
+else
+  propose_gb="$recommended_swap_gb"
 fi
 
-# ====== Jeśli brak pliku konfiguracyjnego — zapytaj użytkownika (tylko pierwszy raz) ======
-if [ -f "$CONF_FILE" ]; then
-  # załaduj ustawienia
-  # shellcheck disable=SC1090
-  source "$CONF_FILE"
-  log "ℹ️ Wczytano ustawienia z $CONF_FILE: SILNIK=$ENGINE, WERSJA=$MC_VERSION"
+# ensure disk space (leave ~1GB free)
+if [ "$disk_free_gb" -lt $(( propose_gb + 1 )) ]; then
+  log "❌ Za mało miejsca na dysku aby utworzyć proponowany swap ${propose_gb}G (wolne: ${disk_free_gb}G)."
+  propose_gb=0
+fi
+
+# ===== ask user to create swap if needed =====
+SWAPFILE="/swapfile_mc_auto"
+FINAL_SWAP_CREATED=0
+SUDO_OK=0
+if command -v sudo >/dev/null 2>&1; then SUDO_OK=1; fi
+
+if [ "$propose_gb" -gt 0 ] && [ "$swap_gb" -eq 0 ]; then
+  read -rp "🔧 Utworzyć plik swap ${propose_gb}G (wymaga sudo)? (Y/n) [Y]: " yn
+  yn=${yn:-Y}
 else
-  echo
-  echo "🛠️ Konfiguracja serwera (wykonywane tylko teraz; zapisywane w $CONF_FILE)"
-  echo
-  # Silnik serwera — wybór
-  PS3="Wybierz silnik serwera (podaj numer): "
-  options=("PaperMC" "PurpurMC" "Forge" "NeoForge" "Fabric")
-  select opt in "${options[@]}"; do
-    if [[ -n "$opt" ]]; then
-      ENGINE="$opt"
-      break
+  yn="n"
+fi
+
+if [[ "$yn" =~ ^[Yy]$ ]] && [ "$propose_gb" -gt 0 ]; then
+  if [ "$SUDO_OK" -ne 1 ]; then
+    log "❌ Brak 'sudo' w PATH — nie można utworzyć swapu automatycznie. Kontynuuję bez swap."
+  else
+    log "🔧 Tworzę plik swap ${propose_gb}G jako $SWAPFILE ..."
+    # spróbuj utworzyć plik swap (fallocate, fallback dd)
+    if sudo fallocate -l "${propose_gb}G" "$SWAPFILE" 2>/dev/null; then
+      :
     else
-      echo "❌ Niepoprawny wybór. Wybierz numer z listy."
+      sudo dd if=/dev/zero of="$SWAPFILE" bs=1M count=$(( propose_gb * 1024 )) status=none
     fi
-  done
-
-  # Wersja Minecraft — walidacja: >=1.17 i <= LATEST_MC
-  while true; do
-    echo
-    read -rp "🎮 Jaka wersja Minecraft? (np. 1.21 lub 1.21.7) — dozwolone: od 1.17 do $LATEST_MC: " MC_VERSION
-    # prosty regex na format num.num(.num)
-    if ! [[ "$MC_VERSION" =~ ^[0-9]+\.[0-9]+([.][0-9]+)?$ ]]; then
-      echo "❌ Niepoprawny format wersji. Użyj np. 1.20 lub 1.20.1."
-      continue
-    fi
-    if ! version_ge "$MC_VERSION" "1.17"; then
-      echo "❌ Wersja musi być >= 1.17."
-      continue
-    fi
-    if [ "$LATEST_MC" != "999" ]; then
-      if ! version_le "$MC_VERSION" "$LATEST_MC"; then
-        echo "❌ Wersja nie może być nowsza niż najnowsza stabilna ($LATEST_MC)."
-        continue
+    sudo chmod 600 "$SWAPFILE"
+    if ! sudo mkswap "$SWAPFILE" >/dev/null 2>&1; then
+      log "❌ mkswap nie powiodło się. Usuwam plik i kontynuuję bez swap."
+      sudo rm -f "$SWAPFILE" 2>/dev/null || true
+    else
+      # spróbuj włączyć swap, ale jeśli nie pójdzie - nie przerywamy działania
+      if sudo swapon "$SWAPFILE" >/dev/null 2>&1; then
+        FINAL_SWAP_CREATED=1
+        log "✅ Swap ${propose_gb}G aktywowany jako $SWAPFILE"
+        # odswież wartości
+        swap_kb=$(get_swap_total_kb)
+        swap_gb=$(( swap_kb / 1024 / 1024 ))
+        avail_kb=$(get_mem_available_kb)
+        avail_gb=$(( avail_kb / 1024 / 1024 ))
+      else
+        log "❌ Nie udało się włączyć swapu (Operation not permitted lub brak uprawnień)."
+        log "➡ Usuwam nieaktywny plik swap (jeśli utworzony)."
+        sudo rm -f "$SWAPFILE" 2>/dev/null || true
+        FINAL_SWAP_CREATED=0
       fi
     fi
-    break
-  done
-
-  # zapisz ustawienia (żeby nie pytać przy następnym uruchomieniu)
-  cat > "$CONF_FILE" <<EOF
-ENGINE="$ENGINE"
-MC_VERSION="$MC_VERSION"
-EOF
-  log "✅ Ustawienia zapisane do $CONF_FILE"
+  fi
 fi
 
-# ====== Pobierz server.jar tylko jeśli nie ma ======
-if [ -f server.jar ]; then
-  log "📦 server.jar już istnieje — pomijam pobieranie."
-else
-  log "📥 Przygotowuję pobranie dla silnika: $ENGINE, wersja: $MC_VERSION"
-
-  case "$ENGINE" in
-    "PaperMC")
-      log "🔗 Pobieram PaperMC $MC_VERSION..."
-      # pobierz najnowszy build dla danej wersji
-      LATEST_BUILD="$(curl -s -A "$USER_AGENT" "https://api.papermc.io/v2/projects/paper/versions/$MC_VERSION" | jq -r '.builds[-1] // empty')"
-      if [ -z "$LATEST_BUILD" ]; then
-        echo "❌ Nie udało się znaleźć buildu PaperMC dla wersji $MC_VERSION przez API."
-        echo "   Sprawdź wersję i spróbuj ponownie."
-        exit 1
-      fi
-      DOWNLOAD_URL="https://api.papermc.io/v2/projects/paper/versions/$MC_VERSION/builds/$LATEST_BUILD/downloads/paper-$MC_VERSION-$LATEST_BUILD.jar"
-      log "🔗 Pobieram z: $DOWNLOAD_URL"
-      if ! wget -q --show-progress --user-agent="$USER_AGENT" "$DOWNLOAD_URL" -O server.jar; then
-        echo "❌ Pobieranie PaperMC nie powiodło się."
-        exit 1
-      fi
-      log "✅ PaperMC $MC_VERSION (build $LATEST_BUILD) pobrany jako server.jar."
-      ;;
-    "PurpurMC")
-      log "🔗 Pobieram Purpur $MC_VERSION..."
-      # Purpur ma prosty endpoint do pobrania latest build per version
-      DOWNLOAD_URL="https://api.purpurmc.org/v2/purpur/$MC_VERSION/latest/download"
-      log "🔗 Pobieram z: $DOWNLOAD_URL"
-      if ! wget -q --show-progress --user-agent="$USER_AGENT" "$DOWNLOAD_URL" -O server.jar; then
-        echo "❌ Pobieranie Purpur nie powiodło się."
-        exit 1
-      fi
-      log "✅ Purpur $MC_VERSION pobrany jako server.jar."
-      ;;
-    "Forge"|"NeoForge"|"Fabric")
-      log "⚠️ Dla $ENGINE pobiorę VANILLA server.jar (Mojang)."
-      # Pobierz URL servera z manifestu Mojang
-      VERSION_URL="$(curl -s -A "$USER_AGENT" "https://launchermeta.mojang.com/mc/game/version_manifest.json" | jq -r --arg v "$MC_VERSION" '.versions[] | select(.id==$v) | .url // empty')"
-      if [ -z "$VERSION_URL" ]; then
-        echo "❌ Nie znaleziono danych wersji $MC_VERSION w manifest.json Mojang."
-        exit 1
-      fi
-      SERVER_JAR_URL="$(curl -s -A "$USER_AGENT" "$VERSION_URL" | jq -r '.downloads.server.url // empty')"
-      if [ -z "$SERVER_JAR_URL" ]; then
-        echo "❌ Nie udało się znaleźć URL do server.jar dla wersji $MC_VERSION."
-        exit 1
-      fi
-      log "🔗 Pobieram VANILLA server.jar z: $SERVER_JAR_URL"
-      if ! wget -q --show-progress --user-agent="$USER_AGENT" "$SERVER_JAR_URL" -O server.jar; then
-        echo "❌ Pobieranie vanilla server.jar nie powiodło się."
-        exit 1
-      fi
-      log "✅ Vanilla server.jar $MC_VERSION pobrany jako server.jar."
-      log "ℹ️ Uwaga: Aby zainstalować $ENGINE (Forge/NeoForge/Fabric) musisz uruchomić instalator/loader osobno — ten skrypt pobiera tylko vanilla server.jar jako punkt startowy."
-      ;;
-    *)
-      echo "❌ Nieznany silnik: $ENGINE"
-      exit 1
-      ;;
-  esac
-fi
-
-# ====== Akceptacja EULA ======
-if [ ! -f eula.txt ]; then
-  log "📜 Tworzę eula.txt (eula=true)"
-  echo "eula=true" > eula.txt
-else
-  log "📜 eula.txt już istnieje."
-fi
-
-# ====== Pytanie o RAM (1-15 GB) ======
+# ===== ask user how much RAM to assign (1-15) =====
 while true; do
   echo
-  read -rp "⚙️ Ile chcesz GB RAM dla serwera (liczba całkowita 1-15)? " RAM_CHOICE
+  read -rp "⚙️ Ile GB RAM chcesz przydzielić JVM dla Minecraft (1-15)? [zalecane=${avail_gb}G]: " RAM_CHOICE
+  RAM_CHOICE=${RAM_CHOICE:-$avail_gb}
   if ! [[ "$RAM_CHOICE" =~ ^[0-9]+$ ]]; then
     echo "❌ Podaj liczbę całkowitą."
     continue
@@ -219,9 +121,58 @@ while true; do
   break
 done
 
-MEM_ARG="${RAM_CHOICE}G"
-log
-log "🚀 Uruchamiam serwer: java -Xmx${MEM_ARG} -Xms${MEM_ARG} -jar server.jar nogui"
-log "Aby zatrzymać serwer użyj w konsoli komendy 'stop' lub Ctrl+C'."
+# if requested > available, warn and allow force or fallback to available
+if [ "$RAM_CHOICE" -gt "$avail_gb" ]; then
+  echo
+  echo "⚠️ Uwaga: MemAvailable=${avail_gb}G, a żądasz ${RAM_CHOICE}G."
+  read -rp "Chcesz wymusić ${RAM_CHOICE}G (może spowodować OOM/freeze) czy ustawić na ${avail_gb}G? (f = force / a = ustaw dostępne) [a]: " choice
+  choice=${choice:-a}
+  if [[ "$choice" =~ ^[Ff]$ ]]; then
+    ALLOC_GB="$RAM_CHOICE"
+  else
+    ALLOC_GB="$avail_gb"
+  fi
+else
+  ALLOC_GB="$RAM_CHOICE"
+fi
 
-exec java -Xmx"${MEM_ARG}" -Xms"${MEM_ARG}" -jar server.jar nogui
+# final clamp & info
+if [ "$ALLOC_GB" -lt 1 ]; then ALLOC_GB=1; fi
+if [ "$ALLOC_GB" -gt 15 ]; then ALLOC_GB=15; fi
+
+MEM_ARG="${ALLOC_GB}G"
+log
+log "🚀 Uruchamiam serwer: java -Xms1G -Xmx${MEM_ARG} (GC log -> logs/gc.log)"
+if [ "$FINAL_SWAP_CREATED" -eq 1 ]; then
+  log "ℹ️ Swap utworzony jako $SWAPFILE. Aby usunąć później: sudo swapoff $SWAPFILE && sudo rm -f $SWAPFILE"
+fi
+
+# ===== prepare & run JVM =====
+if [ ! -f server.jar ]; then
+  echo "❌ Nie znaleziono server.jar w $SRV_DIR. Umieść go tam i uruchom skrypt ponownie."
+  exit 1
+fi
+
+mkdir -p logs
+GC_LOG_FILE="logs/gc.log"
+
+JAVA_CMD=(java
+  -Xms1G
+  -Xmx"${MEM_ARG}"
+  -XX:+UseG1GC
+  -XX:MaxGCPauseMillis=200
+  -XX:+UnlockExperimentalVMOptions
+  -XX:+ParallelRefProcEnabled
+  -XX:InitiatingHeapOccupancyPercent=45
+  -XX:+OptimizeStringConcat
+  -XX:+AlwaysPreTouch
+  -XX:+DisableExplicitGC
+  -Xlog:gc*:file="${GC_LOG_FILE}":time,uptime,level,tags
+  -XX:+HeapDumpOnOutOfMemoryError
+  -XX:HeapDumpPath=./heapdump.hprof
+  -jar server.jar
+  nogui
+)
+
+# exec JVM (zastąpi proces skryptu)
+exec "${JAVA_CMD[@]}"
