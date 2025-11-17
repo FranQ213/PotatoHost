@@ -1,0 +1,138 @@
+# Citizens NPC Storage
+
+last-created-npc-id: 5
+npc:
+  '3':
+    metadata:
+      cached-skin-uuid: 32b26697-2d6b-497f-98f9-b876fdebca28
+      cached-skin-uuid-name: 9618a9d4-77cc-41d6-9754-255b0484c653
+    name: '&bDoubles'
+    uuid: a80e27e4-7b6d-437e-a078-c3317202ffdd
+    traits:
+      type: PLAYER
+      skintrait:
+        signature: cNveAW4j0zcWQqMcKaK0npvTjyv8j8c+bZNetGB+why98tnsvzcta3+O2bkjotddolKcJtyK+UjJlS0l0+p6N3MsqrDrzxmhcY9deeXXsCrbVlCd+qStXHjN3Mw4tRhs01LlxqN5jg2UHfu4IJF9sjNLGI5WqAjd5DTvrUserl2Y8w0BImdIjdFNxiYdn+F6qLMtpQm2Kal9sFOfrNZKCBMxsdAabdL+r9Xm2mTnPgs3eUEanAoKeEyoq0uAlwmI1IcOnO4ZIGlaBEE/fSZBg6N07NZ06ZIS1EeSBF7F2U91ogJZAVwx9PdDBjdVn1WF4XKzc6PxuUdZZvBWCzae99uXfQncgMUSMRY+amUluIv6d9y5IuZB9BqPJ37RivzHX3+42zLl0JG8+Lnz6cC5XYgu26OcC1ICvqRvgiwyLfyO8IXcpU+Hr7Q5qWrVON/5ZuFgwOARfB6jZeNSn2d7/9CK8gjl4tal2Bc2nVLLDu5/cebvfcJe5IUN8tQmWg2aE3QcdOJxKDoa5UNe33LnEAeWvnWaTeZ12QiKeSu9rhGAg6uQL1IpXWSvPsFcJTwd2oSATNIF90M8OK2oICBhuUG64I821ApSI+SBsYx3tFKUaRFZGdKBFClu0jOPvIdwZlyCEeZXVGFpo9U5b8nhWw9DGl8X8RN9sGlSdCp7RnU=
+        skinName: 9618a9d4-77cc-41d6-9754-255b0484c653
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTcxMjg0NDg4OTEwOSwKICAicHJvZmlsZUlkIiA6ICI4YjA2ZmU5ZGNjNjg0NDNmYWNmM2QzODA0NWNkNTMyNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDYXN0aWVsY3ZyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU3OWViNDgwOTUzMGZiMTZmZDU2OWI4MTNlZTg5NmRhM2QzNjllYzllNDRhMjkyMzFiOWIxYTE5YWZlZjM4NzEiCiAgICB9CiAgfQp9
+      spawned: true
+      location:
+        bodyYaw: -89.55185
+        world: world
+        x: -182.3905
+        y: 104.0
+        z: 134.6164
+        yaw: -89.5518
+        pitch: -1.0502
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      commandtrait:
+        commands:
+          '0':
+            command: sba gamesinv double
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      owner:
+        uuid: 2cfbfe4c-a107-3b27-a53b-e349c29fdcea
+    traitnames: scoreboardtrait,spawned,owner,commandtrait,skintrait,location,inventory,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '4':
+    metadata:
+      cached-skin-uuid: c480084b-c9a1-42c8-b59d-abf295232fcf
+      cached-skin-uuid-name: 8f2793c6-b20a-4d55-a15a-9ea9fcd3cd35
+    name: '&bTriples'
+    uuid: e6fa196b-7a7e-4c90-8b94-a303edc822b1
+    traits:
+      location:
+        bodyYaw: -91.49997
+        world: world
+        x: -182.6353
+        y: 104.0
+        z: 131.6216
+        yaw: -91.5
+        pitch: 2.6999
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      spawned: true
+      type: PLAYER
+      owner:
+        uuid: 2cfbfe4c-a107-3b27-a53b-e349c29fdcea
+      skintrait:
+        signature: cNveAW4j0zcWQqMcKaK0npvTjyv8j8c+bZNetGB+why98tnsvzcta3+O2bkjotddolKcJtyK+UjJlS0l0+p6N3MsqrDrzxmhcY9deeXXsCrbVlCd+qStXHjN3Mw4tRhs01LlxqN5jg2UHfu4IJF9sjNLGI5WqAjd5DTvrUserl2Y8w0BImdIjdFNxiYdn+F6qLMtpQm2Kal9sFOfrNZKCBMxsdAabdL+r9Xm2mTnPgs3eUEanAoKeEyoq0uAlwmI1IcOnO4ZIGlaBEE/fSZBg6N07NZ06ZIS1EeSBF7F2U91ogJZAVwx9PdDBjdVn1WF4XKzc6PxuUdZZvBWCzae99uXfQncgMUSMRY+amUluIv6d9y5IuZB9BqPJ37RivzHX3+42zLl0JG8+Lnz6cC5XYgu26OcC1ICvqRvgiwyLfyO8IXcpU+Hr7Q5qWrVON/5ZuFgwOARfB6jZeNSn2d7/9CK8gjl4tal2Bc2nVLLDu5/cebvfcJe5IUN8tQmWg2aE3QcdOJxKDoa5UNe33LnEAeWvnWaTeZ12QiKeSu9rhGAg6uQL1IpXWSvPsFcJTwd2oSATNIF90M8OK2oICBhuUG64I821ApSI+SBsYx3tFKUaRFZGdKBFClu0jOPvIdwZlyCEeZXVGFpo9U5b8nhWw9DGl8X8RN9sGlSdCp7RnU=
+        skinName: 8f2793c6-b20a-4d55-a15a-9ea9fcd3cd35
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTcxMjg0NDg4OTEwOSwKICAicHJvZmlsZUlkIiA6ICI4YjA2ZmU5ZGNjNjg0NDNmYWNmM2QzODA0NWNkNTMyNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDYXN0aWVsY3ZyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU3OWViNDgwOTUzMGZiMTZmZDU2OWI4MTNlZTg5NmRhM2QzNjllYzllNDRhMjkyMzFiOWIxYTE5YWZlZjM4NzEiCiAgICB9CiAgfQp9
+      commandtrait:
+        commands:
+          '0':
+            command: sba gamesinv triples
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+    traitnames: scoreboardtrait,spawned,owner,commandtrait,skintrait,location,inventory,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '5':
+    metadata:
+      cached-skin-uuid-name: 968310e5-f035-46eb-a56e-aed9f1c1e721
+    name: '&bSolo'
+    uuid: 482eaa9d-9150-4a2f-8f20-a83d154dca5a
+    traits:
+      location:
+        bodyYaw: -89.65045
+        world: world
+        x: -182.4225
+        y: 104.0
+        z: 137.4401
+        yaw: -89.6505
+        pitch: 2.6989
+      type: PLAYER
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      skintrait:
+        signature: cNveAW4j0zcWQqMcKaK0npvTjyv8j8c+bZNetGB+why98tnsvzcta3+O2bkjotddolKcJtyK+UjJlS0l0+p6N3MsqrDrzxmhcY9deeXXsCrbVlCd+qStXHjN3Mw4tRhs01LlxqN5jg2UHfu4IJF9sjNLGI5WqAjd5DTvrUserl2Y8w0BImdIjdFNxiYdn+F6qLMtpQm2Kal9sFOfrNZKCBMxsdAabdL+r9Xm2mTnPgs3eUEanAoKeEyoq0uAlwmI1IcOnO4ZIGlaBEE/fSZBg6N07NZ06ZIS1EeSBF7F2U91ogJZAVwx9PdDBjdVn1WF4XKzc6PxuUdZZvBWCzae99uXfQncgMUSMRY+amUluIv6d9y5IuZB9BqPJ37RivzHX3+42zLl0JG8+Lnz6cC5XYgu26OcC1ICvqRvgiwyLfyO8IXcpU+Hr7Q5qWrVON/5ZuFgwOARfB6jZeNSn2d7/9CK8gjl4tal2Bc2nVLLDu5/cebvfcJe5IUN8tQmWg2aE3QcdOJxKDoa5UNe33LnEAeWvnWaTeZ12QiKeSu9rhGAg6uQL1IpXWSvPsFcJTwd2oSATNIF90M8OK2oICBhuUG64I821ApSI+SBsYx3tFKUaRFZGdKBFClu0jOPvIdwZlyCEeZXVGFpo9U5b8nhWw9DGl8X8RN9sGlSdCp7RnU=
+        skinName: 968310e5-f035-46eb-a56e-aed9f1c1e721
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTcxMjg0NDg4OTEwOSwKICAicHJvZmlsZUlkIiA6ICI4YjA2ZmU5ZGNjNjg0NDNmYWNmM2QzODA0NWNkNTMyNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDYXN0aWVsY3ZyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU3OWViNDgwOTUzMGZiMTZmZDU2OWI4MTNlZTg5NmRhM2QzNjllYzllNDRhMjkyMzFiOWIxYTE5YWZlZjM4NzEiCiAgICB9CiAgfQp9
+      spawned: true
+      owner:
+        uuid: 2cfbfe4c-a107-3b27-a53b-e349c29fdcea
+      commandtrait:
+        commands:
+          '0':
+            command: sba gamesinv solo
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+    traitnames: scoreboardtrait,spawned,owner,commandtrait,skintrait,location,inventory,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false

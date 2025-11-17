@@ -1,0 +1,50 @@
+{
+   "Ready": true,
+   "ManualCheckpoints": false,
+   "Checkpoint": {
+      "0": {
+         "CheckpointX": -147,
+         "CheckpointY": 108,
+         "CheckpointZ": 101,
+         "Location": {
+            "world": "world",
+            "x": -146.5,
+            "y": 109.5,
+            "z": 101.5,
+            "pitch": 55.349384,
+            "yaw": 78.63414
+         }
+      },
+      "1": {
+         "CheckpointX": -132,
+         "CheckpointY": 123,
+         "CheckpointZ": 100,
+         "Location": {
+            "world": "world",
+            "x": -131.5,
+            "y": 124.5,
+            "z": 100.5,
+            "pitch": 59.85067,
+            "yaw": -74.3501
+         }
+      },
+      "2": {
+         "CheckpointX": -116,
+         "CheckpointY": 137,
+         "CheckpointZ": 140,
+         "Location": {
+            "world": "world",
+            "x": -115.5,
+            "y": 138.5,
+            "z": 140.5,
+            "pitch": 67.34977,
+            "yaw": -5.817322
+         }
+      }
+   },
+   "Views": 20,
+   "Checkpoints": 2,
+   "HasFallDamage": false,
+   "Creator": "FranQ213",
+   "Name": "parkour"
+}

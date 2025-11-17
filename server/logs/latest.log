@@ -1,0 +1,269 @@
+[19:02:18] [ServerMain/INFO]: [bootstrap] Running Java 22 (OpenJDK 64-Bit Server VM 22.0.2+9; Eclipse Adoptium Temurin-22.0.2+9) on Linux 6.8.0-1030-azure (amd64)
+[19:02:18] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.8-60-main@29c8822 (2025-09-06T21:49:13Z) for Minecraft 1.21.8
+[19:02:18] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[19:02:19] [ServerMain/INFO]: [PluginInitializerManager] Initialized 12 plugins
+[19:02:19] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (12):
+ - BedWars (0.2.41), Citizens (2.0.37-SNAPSHOT (build 3692)), Essentials (2.21.0-dev+155-803771e), EssentialsChat (2.21.0-dev+155-803771e), LastLocation (3.0), LuckPerms (5.4.152), Multiverse-Core (4.3.12), Parkour (7.2.3), SBA (1.5.17), WorldEdit (7.3.16+cbf4bd5), WorldGuard (7.0.13-beta-2+5c4848b), connect (0.7.0)
+[19:02:23] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[19:02:25] [ServerMain/INFO]: Loaded 1407 recipes
+[19:02:25] [ServerMain/INFO]: Loaded 1520 advancements
+[19:02:25] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[19:02:26] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 426.4ms
+[19:02:26] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[19:02:26] [Server thread/INFO]: Loading properties
+[19:02:26] [Server thread/INFO]: This server is running Paper version 1.21.8-60-main@29c8822 (2025-09-06T21:49:13Z) (Implementing API version 1.21.8-R0.1-SNAPSHOT)
+[19:02:26] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[19:02:26] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:02:26] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:02:27] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[19:02:27] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[19:02:27] [Server thread/INFO]: Default game type: SURVIVAL
+[19:02:27] [Server thread/INFO]: Generating keypair
+[19:02:27] [Server thread/INFO]: Starting Minecraft server on *:25565
+[19:02:27] [Server thread/INFO]: Using epoll channel type
+[19:02:27] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[19:02:27] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loading 5 libraries... please wait
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/ch/ethz/globis/phtree/phtree/2.8.1/phtree-2.8.1.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/org/joml/joml/1.10.8/joml-1.10.8.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/it/unimi/dsi/fastutil/8.5.15/fastutil-8.5.15.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-platform-bukkit/4.3.3/adventure-platform-bukkit-4.3.3.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-platform-api/4.3.3/adventure-platform-api-4.3.3.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-text-serializer-bungeecord/4.3.3/adventure-text-serializer-bungeecord-4.3.3.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-text-serializer-legacy/4.13.1/adventure-text-serializer-legacy-4.13.1.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-nbt/4.13.1/adventure-nbt-4.13.1.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/org/jetbrains/annotations/24.0.1/annotations-24.0.1.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-text-serializer-gson/4.13.1/adventure-text-serializer-gson-4.13.1.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-text-serializer-gson-legacy-impl/4.13.1/adventure-text-serializer-gson-legacy-impl-4.13.1.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-platform-facet/4.3.3/adventure-platform-facet-4.3.3.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-platform-viaversion/4.3.3/adventure-platform-viaversion-4.3.3.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-text-minimessage/4.17.0/adventure-text-minimessage-4.17.0.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-api/4.17.0/adventure-api-4.17.0.jar
+[19:02:28] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/PotatoHost/server/libraries/net/kyori/adventure-key/4.17.0/adventure-key-4.17.0.jar
+[19:02:28] [Server thread/INFO]: [BedWars] Loaded NMS modules for 1.21.8 in namespaces [mojang]
+[19:02:28] [Server thread/INFO]: [SBA] Loaded NMS modules for 1.21.8 in namespaces [mojang]
+[19:02:28] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.3.16+cbf4bd5
+[19:02:29] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@3398ab84]
+[19:02:29] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.13-beta-2+5c4848b
+[19:02:29] [Server thread/INFO]: [Multiverse-Core] Loading server plugin Multiverse-Core v4.3.12
+[19:02:29] [Server thread/INFO]: [Citizens] Loading server plugin Citizens v2.0.37-SNAPSHOT (build 3692)
+[19:02:29] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.4.152
+[19:02:29] [Server thread/INFO]: [BedWars] Loading server plugin BedWars v0.2.41
+[19:02:29] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.21.0-dev+155-803771e
+[19:02:29] [Server thread/INFO]: [SBA] Loading server plugin SBA v1.5.17
+[19:02:30] [Server thread/INFO]: [LastLocation] Loading server plugin LastLocation v3.0
+[19:02:30] [Server thread/INFO]: [connect] Loading server plugin connect v0.7.0
+[19:02:31] [Server thread/INFO]: [connect] Took 970ms to boot Connect
+[19:02:31] [Server thread/INFO]: [Parkour] Loading server plugin Parkour v7.2.3
+[19:02:31] [Server thread/INFO]: [EssentialsChat] Loading server plugin EssentialsChat v2.21.0-dev+155-803771e
+[19:02:31] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:02:31] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.3.16+cbf4bd5
+[19:02:31] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[19:02:31] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:02:31] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v1_21_6.PaperweightAdapter as the Bukkit adapter
+[19:02:32] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.4.152
+[19:02:33] [Server thread/INFO]:         __    
+[19:02:33] [Server thread/INFO]:   |    |__)   LuckPerms v5.4.152
+[19:02:33] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[19:02:33] [Server thread/INFO]: 
+[19:02:33] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[19:02:33] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[19:02:33] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[19:02:34] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[19:02:34] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1236ms)
+[19:02:34] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:02:34] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:02:34] [Server thread/WARN]: Whilst this makes it possible to use Velocity, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[19:02:34] [Server thread/WARN]: Please see https://docs.papermc.io/velocity/security for further information.
+[19:02:34] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:02:34] [Server thread/INFO]: Preparing level "world"
+[19:02:35] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[19:02:35] [Server thread/INFO]: Preparing spawn area: 0%
+[19:02:35] [Server thread/INFO]: Preparing spawn area: 51%
+[19:02:35] [Server thread/INFO]: Time elapsed: 546 ms
+[19:02:35] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[19:02:35] [Server thread/INFO]: Preparing spawn area: 0%
+[19:02:36] [Server thread/INFO]: Preparing spawn area: 4%
+[19:02:36] [Server thread/INFO]: Time elapsed: 592 ms
+[19:02:36] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[19:02:36] [Server thread/INFO]: Preparing spawn area: 0%
+[19:02:36] [Server thread/INFO]: Time elapsed: 110 ms
+[19:02:36] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.13-beta-2+5c4848b
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[19:02:36] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[19:02:36] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:02:36] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v4.3.12
+[19:02:36] [Server thread/WARN]: [Multiverse-Core] "Multiverse-Core v4.3.12" has registered a listener for org.bukkit.event.entity.EntityCreatePortalEvent on method "public void com.onarandombox.MultiverseCore.listeners.MVPortalListener.entityPortalCreate(org.bukkit.event.entity.EntityCreatePortalEvent)", but the event is Deprecated. "Server performance will be affected"; please notify the authors [dumptruckman, Rigby, fernferret, lithium3141, main--].
+[19:02:36] [Server thread/INFO]: [Multiverse-Core] §aWe are aware of the warning about the deprecated event. There is no alternative that allows us to do what we need to do and performance impact is negligible. It is safe to ignore.
+[19:02:36] [Server thread/INFO]: Preparing start region for dimension minecraft:mountains
+[19:02:37] [Server thread/INFO]: Preparing spawn area: 0%
+[19:02:37] [Server thread/INFO]: Time elapsed: 104 ms
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Mountains) TNT ignition is PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Mountains) Lighters are PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Mountains) Lava fire is PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Mountains) Fire spread is UNRESTRICTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Mountains'
+[19:02:37] [Server thread/INFO]: Preparing start region for dimension minecraft:cave
+[19:02:37] [Server thread/INFO]: Preparing spawn area: 0%
+[19:02:37] [Server thread/INFO]: Time elapsed: 61 ms
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Cave) TNT ignition is PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Cave) Lighters are PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Cave) Lava fire is PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Cave) Fire spread is UNRESTRICTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Cave'
+[19:02:37] [Server thread/WARN]: [Multiverse-Core] WorldManager: Can't load this world because the folder was deleted/moved: Caves
+[19:02:37] [Server thread/WARN]: [Multiverse-Core] Use '/mv remove' to remove it from the config!
+[19:02:37] [Server thread/INFO]: Preparing start region for dimension minecraft:end
+[19:02:37] [Server thread/INFO]: Preparing spawn area: 0%
+[19:02:37] [Server thread/INFO]: Time elapsed: 64 ms
+[19:02:37] [Server thread/INFO]: [WorldGuard] (End) TNT ignition is PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (End) Lighters are PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (End) Lava fire is PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (End) Fire spread is UNRESTRICTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'End'
+[19:02:37] [Server thread/WARN]: [Multiverse-Core] WorldManager: Can't load this world because the folder was deleted/moved: Desert
+[19:02:37] [Server thread/WARN]: [Multiverse-Core] Use '/mv remove' to remove it from the config!
+[19:02:37] [Server thread/INFO]: Preparing start region for dimension minecraft:boat
+[19:02:37] [Server thread/INFO]: Preparing spawn area: 0%
+[19:02:37] [Server thread/INFO]: Time elapsed: 68 ms
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Boat) TNT ignition is PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Boat) Lighters are PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Boat) Lava fire is PERMITTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] (Boat) Fire spread is UNRESTRICTED.
+[19:02:37] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Boat'
+[19:02:37] [Server thread/INFO]: [Multiverse-Core] 7 - World(s) loaded.
+[19:02:37] [Server thread/WARN]: [Multiverse-Core] Buscript failed to load! The script command will be disabled! If you would like not to see this message, use `/mv conf enablebuscript false` to disable Buscript from loading.
+[19:02:37] [Server thread/INFO]: [Multiverse-Core] Version 4.3.12 (API v24) Enabled - By dumptruckman, Rigby, fernferret, lithium3141 and main--
+[19:02:37] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.37-SNAPSHOT (build 3692)
+[19:02:37] [Server thread/INFO]: [Citizens] Unable to load Adventure, chat components will not work
+[19:02:37] [Server thread/INFO]: [Citizens] Using mojmapped server, avoiding server package checks
+[19:02:37] [Server thread/ERROR]: [Citizens] Could not fetch NMS field cj: [[cj.
+[19:02:37] [Server thread/ERROR]: [Citizens] Could not fetch NMS field cj: [[null.
+[19:02:37] [Server thread/ERROR]: Error occurred while enabling Citizens v2.0.37-SNAPSHOT (build 3692) (Is it up to date?)
+java.lang.NoClassDefFoundError: org/bukkit/craftbukkit/v1_21_R3/boss/CraftBossBar
+	at Citizens-2.0.37-b3692.jar/net.citizensnpcs.nms.v1_21_R3.util.NMSImpl.<clinit>(NMSImpl.java:2728) ~[Citizens-2.0.37-b3692.jar:?]
+	at java.base/java.lang.Class.forName0(Native Method) ~[?:?]
+	at java.base/java.lang.Class.forName(Unknown Source) ~[?:?]
+	at java.base/java.lang.Class.forName(Unknown Source) ~[?:?]
+	at io.papermc.reflectionrewriter.runtime.AbstractDefaultRulesReflectionProxy.forName(AbstractDefaultRulesReflectionProxy.java:68) ~[reflection-rewriter-runtime-0.0.3.jar:?]
+	at io.papermc.paper.pluginremap.reflect.PaperReflectionHolder.forName(Unknown Source) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at Citizens-2.0.37-b3692.jar/net.citizensnpcs.api.util.SpigotUtil.lambda$getMinecraftPackage$1(SpigotUtil.java:176) ~[Citizens-2.0.37-b3692.jar:?]
+	at Citizens-2.0.37-b3692.jar/net.citizensnpcs.api.util.SpigotUtil.getMinecraftPackage(SpigotUtil.java:181) ~[Citizens-2.0.37-b3692.jar:?]
+	at Citizens-2.0.37-b3692.jar/net.citizensnpcs.Citizens.onEnable(Citizens.java:326) ~[Citizens-2.0.37-b3692.jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:652) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:608) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:743) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:488) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:280) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1164) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:310) ~[paper-1.21.8.jar:1.21.8-60-29c8822]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: org.bukkit.craftbukkit.v1_21_R3.boss.CraftBossBar
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:205) ~[paper-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:172) ~[paper-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(Unknown Source) ~[?:?]
+	... 21 more
+[19:02:37] [Server thread/INFO]: [Citizens] Disabling Citizens v2.0.37-SNAPSHOT (build 3692)
+[19:02:37] [Server thread/INFO]: [BedWars] Enabling BedWars v0.2.41
+[19:02:37] [Server thread/INFO]: [BedWars] Successfully loaded messages for BedWars! Language: English
+[19:02:37] [Server thread/INFO]: [BedWars] Loading statistics from YAML-File ...
+[19:02:38] [Server thread/INFO]: =====================  by ScreamingSandals <Misat11, Iamceph, Pronze, ZlataOvce>
+[19:02:38] [Server thread/INFO]: + Screaming BedWars +  Version: 0.2.41
+[19:02:38] [Server thread/INFO]: =====================  STABLE VERSION
+[19:02:38] [Server thread/INFO]: [BW] Arena End loaded!
+[19:02:38] [Server thread/INFO]: [BW] World Desert was not found, but we found Multiverse-Core, so we will try to load this world.
+[19:02:38] [Server thread/WARN]: [Multiverse-Core] WorldManager: Can't load this world because the folder was deleted/moved: Desert
+[19:02:38] [Server thread/WARN]: [Multiverse-Core] Use '/mv remove' to remove it from the config!
+[19:02:38] [Server thread/INFO]: [BW] Arena Desert can't be loaded, because world Desert is missing!
+[19:02:38] [Server thread/INFO]: [BW] Arena Cave loaded!
+[19:02:38] [Server thread/INFO]: [BW] World Caves was not found, but we found Multiverse-Core, so we will try to load this world.
+[19:02:38] [Server thread/WARN]: [Multiverse-Core] WorldManager: Can't load this world because the folder was deleted/moved: Caves
+[19:02:38] [Server thread/WARN]: [Multiverse-Core] Use '/mv remove' to remove it from the config!
+[19:02:38] [Server thread/INFO]: [BW] Arena Caves can't be loaded, because world Caves is missing!
+[19:02:38] [Server thread/INFO]: [BW] Arena Mountains loaded!
+[19:02:38] [Server thread/INFO]: Everything is loaded! If you like our work, consider visiting our Patreon! <3
+[19:02:38] [Server thread/INFO]: https://www.patreon.com/screamingsandals
+[19:02:38] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.0-dev+155-803771e
+[19:02:38] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
+[19:02:38] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[19:02:38] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Reflection Sync Commands Provider as the provider for SyncCommandsProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Reflection Spawner Block Provider as the provider for SpawnerBlockProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[19:02:38] [Server thread/INFO]: [Essentials] Loaded 43465 items from items.json.
+[19:02:38] [Server thread/INFO]: [Essentials] Using locale en_US
+[19:02:38] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[19:02:39] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[19:02:39] [Server thread/WARN]: [Essentials] Detected supported permissions plugin LuckPerms without Vault installed.
+[19:02:39] [Server thread/WARN]: [Essentials] Features such as chat prefixes/suffixes and group-related functionality will not work until you install Vault.
+[19:02:39] [Server thread/INFO]: [Essentials] Using superperms-based permissions.
+[19:02:39] [Server thread/INFO]: [SBA] Enabling SBA v1.5.17
+[19:02:39] [Thread-8/INFO]: No updates found
+[19:02:39] [Server thread/INFO]: [SBA] SBA initialized using Bedwars 0.2.41
+[19:02:39] [Server thread/INFO]: [SBA] Plugin has finished loading!
+[19:02:39] [Server thread/INFO]: [SBA] SBA Initialized on JAVA 22.0.2
+[19:02:39] [Server thread/INFO]: [SBA] SBA Commit is on par with a2890e0
+[19:02:39] [Server thread/INFO]: [LastLocation] Enabling LastLocation v3.0
+[19:02:39] [Server thread/INFO]: [connect] Enabling connect v0.7.0
+[19:02:40] [Server thread/INFO]: [connect] Endpoint name: gold-sly
+[19:02:40] [Server thread/INFO]: [connect] Your public address: gold-sly.play.minekube.net
+[19:02:40] [Server thread/INFO]: [Parkour] Enabling Parkour v7.2.3
+[19:02:40] [Server thread/INFO]: [Parkour] 1 courses found.
+[19:02:40] [Server thread/INFO]: [Parkour] 1 courses cached.
+[19:02:40] [Server thread/WARN]: [Parkour] [BountifulAPI] Plugin is missing, link was unsuccessful.
+[19:02:40] [Server thread/WARN]: [Parkour] [Vault (Economy)] Plugin is missing, link was unsuccessful.
+[19:02:40] [Server thread/WARN]: [Parkour] [Vault (Permissions)] Plugin is missing, link was unsuccessful.
+[19:02:40] [Server thread/WARN]: [Parkour] [PlaceholderAPI] Plugin is missing, link was unsuccessful.
+[19:02:40] [Server thread/INFO]: [Parkour] Enabled Parkour v7.2.3
+[19:02:40] [ForkJoinPool.commonPool-worker-1/INFO]: [Parkour] Checking for update...
+[19:02:40] [ForkJoinPool.commonPool-worker-1/WARN]: [Parkour] ==== Parkour ====
+[19:02:40] [ForkJoinPool.commonPool-worker-1/WARN]: [Parkour] An update for Parkour is available: v7.2.5
+[19:02:40] [ForkJoinPool.commonPool-worker-1/WARN]: [Parkour] Available at: https://www.spigotmc.org/resources/parkour.23685/
+[19:02:40] [ForkJoinPool.commonPool-worker-1/WARN]: [Parkour] =================
+[19:02:40] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.21.0-dev+155-803771e
+[19:02:40] [Server thread/INFO]: [EssentialsChat] Starting Metrics. Opt-out using the global bStats config.
+[19:02:41] [Server thread/INFO]: [spark] Starting background profiler...
+[19:02:41] [Server thread/INFO]: Done preparing level "world" (7.127s)
+[19:02:41] [Server thread/INFO]: Running delayed init tasks
+[19:02:41] [Craft Scheduler Thread - 2 - Essentials/INFO]: [Essentials] Fetching version information...
+[19:02:41] [Server thread/INFO]: Done (24.035s)! For help, type "help"
+[19:02:41] [Craft Scheduler Thread - 2 - Essentials/WARN]: [Essentials] You're 139 EssentialsX dev build(s) out of date!
+[19:02:41] [Craft Scheduler Thread - 2 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html
+[19:02:49] [OkHttp https://watch-connect.minekube.net/.../INFO]: [connect] Started watching for new player sessions

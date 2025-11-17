@@ -1,0 +1,17 @@
+data:
+- {properties: randomly_join, row: '1', stack: 'RED_BED;1;§aBed Wars §7(Triples);§7Play
+        Bed Wars {§7Triples}; ;§eClick to play!', column: '3'}
+- {properties: exit, row: '3', stack: BARRIER;1;§cExit, column: '4'}
+- {properties: rejoin, row: '3', stack: ENDER_PEARL;1;§cClick here to rejoin!;§7Click
+        here to rejoin the lastly joined game., column: '8'}
+-   items:
+    -   properties: {gameName: Mountains, name: join}
+        row: '1'
+        stack: PAPER;1;§aMountains;§7Triples; ;§aClick to play
+        column: '2'
+    - {locate: main, row: 4, stack: ARROW;1;§cGo Back, column: 4}
+    options: {render_actual_rows: '6', rows: '6'}
+    row: '1'
+    stack: OAK_SIGN;1;§aMap Selector §7(Triples);§7Pick which map you want to play;§7from
+        a list of available servers.; ;§eClick to browse!
+    column: '5'

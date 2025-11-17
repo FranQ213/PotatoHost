@@ -1,0 +1,17 @@
+data:
+- {stack: 'RED_BED;1;§aBed Wars §7(Solo);§7Play Bed Wars {§7Solo}; ;§eClick to play!',
+    column: '3', properties: randomly_join, row: '1'}
+- {stack: BARRIER;1;§cExit, column: '4', properties: exit, row: '3'}
+- {stack: ENDER_PEARL;1;§cClick here to rejoin!;§7Click here to rejoin the lastly
+        joined game., column: '8', properties: rejoin, row: '3'}
+-   column: '5'
+    items:
+    -   stack: PAPER;1;§aCave;§7Solo; ;§aClick to play
+        column: '2'
+        properties: {name: join, gameName: Cave}
+        row: '1'
+    - {stack: ARROW;1;§cGo Back, column: 4, locate: main, row: 4}
+    options: {render_actual_rows: '6', rows: '6'}
+    row: '1'
+    stack: OAK_SIGN;1;§aMap Selector §7(Solo);§7Pick which map you want to play;§7from
+        a list of available servers.; ;§eClick to browse!

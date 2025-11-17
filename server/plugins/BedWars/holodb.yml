@@ -1,0 +1,8 @@
+locations:
+- ==: org.bukkit.Location
+  world: world
+  x: -124.8633175082637
+  y: 101.8674341661944
+  z: 117.00034995635897
+  pitch: -9.149995
+  yaw: -3.3006318

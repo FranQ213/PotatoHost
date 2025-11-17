@@ -1,0 +1,25 @@
+data:
+- {stack: 'RED_BED;1;§aBed Wars §7(Double);§7Play Bed Wars {§7Double}; ;§eClick to
+        play!', row: '1', properties: randomly_join, column: '3'}
+- {stack: BARRIER;1;§cExit, row: '3', properties: exit, column: '4'}
+- {stack: ENDER_PEARL;1;§cClick here to rejoin!;§7Click here to rejoin the lastly
+        joined game., row: '3', properties: rejoin, column: '8'}
+-   stack: OAK_SIGN;1;§aMap Selector §7(Double);§7Pick which map you want to play;§7from
+        a list of available servers.; ;§eClick to browse!
+    row: '1'
+    options: {rows: '6', render_actual_rows: '6'}
+    items:
+    -   stack: PAPER;1;§aCaves;§7Double; ;§aClick to play
+        row: '1'
+        properties: {gameName: Caves, name: join}
+        column: '2'
+    -   stack: PAPER;1;§aEnd;§7Double; ;§aClick to play
+        row: '1'
+        properties: {gameName: End, name: join}
+        column: '3'
+    -   stack: PAPER;1;§aDesert;§7Double; ;§aClick to play
+        row: '1'
+        properties: {gameName: Desert, name: join}
+        column: '4'
+    - {stack: ARROW;1;§cGo Back, row: 4, locate: main, column: 4}
+    column: '5'

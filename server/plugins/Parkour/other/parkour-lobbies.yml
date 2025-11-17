@@ -1,0 +1,16 @@
+default: 
+   Location: 
+      world: world
+      x: -146.69941300201577
+      y: 104.0
+      z: 101.36003348700106
+      pitch: -4.6505475
+      yaw: 93.1837
+parkour: 
+   Location: 
+      world: world
+      x: -146.69941300201577
+      y: 104.0
+      z: 101.36003348700106
+      pitch: -4.6505475
+      yaw: 93.1837

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1737385157116
+  login: 1737384899759
+money: '0'
+last-account-name: Graf
+lastlocation:
+  world: 96a0b987-2b4d-4141-985b-92f20a33e977
+  world-name: world
+  x: -112.36134677408305
+  y: -58.33118051258211
+  z: 146.55528132184887
+  yaw: 71.55001068115234
+  pitch: 24.45000457763672
+logoutlocation:
+  world: 96a0b987-2b4d-4141-985b-92f20a33e977
+  world-name: world
+  x: -145.62274526314127
+  y: 103.0
+  z: 91.90404933809202
+  yaw: 12.74981689453125
+  pitch: 11.09998607635498

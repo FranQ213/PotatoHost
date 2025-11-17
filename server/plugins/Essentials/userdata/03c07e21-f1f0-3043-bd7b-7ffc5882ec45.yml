@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1737642457670
+  login: 1737642506865
+money: '0'
+last-account-name: makspawers
+logoutlocation:
+  world: 96a0b987-2b4d-4141-985b-92f20a33e977
+  world-name: world
+  x: -132.02963790284318
+  y: 119.02439947795246
+  z: 151.5996029807328
+  yaw: -20.6881103515625
+  pitch: 22.05002212524414
+lastlocation:
+  world: 61ce536d-0b14-47b7-bbf1-5bf30442d8e0
+  world-name: world_nether
+  x: -9.222865438733214
+  y: 66.87633597911214
+  z: 2.3449128651412483
+  yaw: -32.55021286010742
+  pitch: 19.349990844726562

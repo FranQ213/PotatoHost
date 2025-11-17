@@ -1,0 +1,237 @@
+name: Cave
+pauseCountdown: 60
+gameTime: 3600
+world: Cave
+pos1: -295.0619872155806;-55.26213612300186;94.76512464862384;44.25183;-15.4500065
+pos2: -437.0082744804274;77.07998405964628;338.9921623615445;-149.09851;32.999733
+specSpawn: -372.82897487943757;6.0;210.5596943757117;-142.93323;5.2500863
+lobbySpawn: -372.3159536135931;6.0;210.80157350333613;-103.77881;3.0004308
+lobbySpawnWorld: Cave
+minPlayers: 4
+postGameWaiting: 3
+teams:
+  RED:
+    isNewColor: false
+    color: RED
+    maxPlayers: 1
+    bed: -408.0;-3.0;195.0;0.0;0.0
+    spawn: -413.90034361054586;-3.0;204.66016796039114;-86.99872;4.049814
+    actualName: RED
+  BLUE:
+    isNewColor: false
+    color: BLUE
+    maxPlayers: 1
+    bed: -332.0;-3.0;213.0;0.0;0.0
+    spawn: -320.7620190245842;-3.0;201.33064661666498;89.27429;2.1001997
+    actualName: BLUE
+  WHITE:
+    isNewColor: false
+    color: WHITE
+    maxPlayers: 1
+    bed: -383.0;-4.0;285.0;0.0;0.0
+    spawn: -370.9206977137202;-4.0;289.9526769213236;178.31421;-6.708503E-5
+    actualName: WHITE
+  LIME:
+    isNewColor: false
+    color: LIME
+    maxPlayers: 1
+    bed: -374.0;-4.0;144.0;0.0;0.0
+    spawn: -367.0873421512486;-4.0;133.6059246770337;11.649902;1.9498817
+    actualName: LIME
+spawners:
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -418.023538325459;-4.0;203.727689868286;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: iron
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -417.9769109039476;-4.0;206.10990932767396;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: iron
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -417.963898787995;-4.0;204.8196507745591;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: gold
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -383.4445565907718;-4.0;187.54777810557854;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: diamond
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -360.51290479156415;-4.0;229.52052264634443;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: diamond
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -367.0783803806613;-4.0;207.05402742746975;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: emerald
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -315.91600457181687;-4.0;202.90861460291342;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: iron
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -315.8051221631196;-4.0;200.94980625150617;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: iron
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -316.23336653839186;-4.0;202.06494231135989;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: gold
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -371.36328370944875;-5.0;293.8720996509444;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: iron
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -369.1573527069616;-5.0;293.987887229221;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: iron
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -370.21367769433544;-5.0;293.8293486860966;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: gold
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -365.72348284600463;-5.0;130.5493967144435;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: iron
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -368.4048491754235;-5.0;130.47171512694325;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: iron
+- maxSpawnedResources: -1
+  hologramEnabled: true
+  location: -367.13823932905814;-5.0;130.49206878318708;0.0;0.0
+  customName: null
+  startLevel: 1.0
+  team: null
+  type: gold
+stores:
+- isBaby: 'false'
+  loc: -361.69999998807907;-4.0;130.55954955331023;90.10889;0.5998445
+  parent: 'false'
+  shop: shop.yml
+  name: Store
+  skin: null
+  type: VILLAGER
+- isBaby: 'false'
+  loc: -319.5470285279305;-3.0;207.30000001192093;-178.6217;0.60004765
+  parent: 'false'
+  shop: shop.yml
+  name: Store
+  skin: null
+  type: VILLAGER
+- isBaby: 'false'
+  loc: -414.5334678019349;-3.0;199.30000001192093;-2.532959;-1.949206
+  parent: 'false'
+  shop: shop.yml
+  name: Store
+  skin: null
+  type: VILLAGER
+- isBaby: 'false'
+  loc: -372.32653354181565;-4.0;130.51001134901387;-93.6499;-1.1999978
+  parent: 'false'
+  shop: upgradeShop.yml
+  name: TeamUpgrades
+  skin: null
+  type: VILLAGER
+- isBaby: 'false'
+  loc: -376.30000001192093;-4.0;292.57037220599307;-93.620605;-3.7498512
+  parent: 'false'
+  shop: shop.yml
+  name: Store
+  skin: null
+  type: VILLAGER
+- isBaby: 'false'
+  loc: -363.69999998807907;-4.0;292.5138380169316;94.77173;-0.59989005
+  parent: 'false'
+  shop: upgradeShop.yml
+  name: TeamUpgrades
+  skin: null
+  type: VILLAGER
+- isBaby: 'false'
+  loc: -320.4178973734946;-3.0;195.69999998807907;0.025268555;8.100307
+  parent: 'false'
+  shop: upgradeShop.yml
+  name: TeamUpgrades
+  skin: null
+  type: VILLAGER
+- isBaby: 'false'
+  loc: -414.534079238649;-3.0;209.30000001192093;-178.78223;1.3509382
+  parent: 'false'
+  shop: upgradeShop.yml
+  name: TeamUpgrades
+  skin: null
+  type: VILLAGER
+constant:
+  compass-enabled: inherit
+  add-wool-to-inventory-on-join: inherit
+  in-lobby-colored-leather-by-team: inherit
+  allow-crafting: inherit
+  join-randomly-after-lobby-timeout: inherit
+  join-randomly-on-lobby-join: inherit
+  keep-inventory-on-death: inherit
+  prevent-killing-villagers: inherit
+  player-drops: inherit
+  friendlyfire: inherit
+  lobbybossbar: inherit
+  bossbar: inherit
+  lobbyscoreboard: inherit
+  scoreboard: inherit
+  prevent-spawning-mobs: inherit
+  spawner-holograms: inherit
+  spawner-disable-merge: inherit
+  game-start-items: inherit
+  player-respawn-items: inherit
+  spawner-holograms-countdown: inherit
+  damage-when-player-is-not-in-arena: inherit
+  remove-unused-target-blocks: inherit
+  allow-block-falling: inherit
+  holo-above-bed: inherit
+  allow-spectator-join: inherit
+  anchor-auto-fill: inherit
+  anchor-decreasing: inherit
+  cake-target-block-eating: inherit
+  target-block-explosions: inherit
+arenaTime: DAY
+arenaWeather: CLEAR
+lobbyBossBarColor: default
+gameBossBarColor: default

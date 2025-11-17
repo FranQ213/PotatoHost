@@ -1,0 +1,143 @@
+config:
+  plugin-active: true
+  random:
+    x:
+      low: -20000
+      high: 20000
+    z:
+      low: -20000
+      high: 20000
+  teleport-safety:
+    unsafe-materials:
+      __global:
+      - LAVA
+      - WATER
+      - MAGMA_BLOCK
+      - CAMPFIRE
+      - FIRE
+      - SWEET_BERRY_BUSH
+      - CACTUS
+    max-attempts: 5
+  time-thresholds:
+    load-disabled: 800
+    save-disabled: 800
+  blocked-commands:
+  - warp
+  - home
+  - spawn
+  - tp
+  - tppos
+  - tpa
+  - back
+behavior:
+  world:
+    __global:
+      arriving:
+        action: LASTLOCATION
+players:
+  2cfbfe4c-a107-3b27-a53b-e349c29fdcea:
+    last-location:
+      world:
+        ==: org.bukkit.Location
+        world: world
+        x: -171.4387605626433
+        y: 103.0
+        z: 136.8317423677166
+        pitch: 11.84968
+        yaw: 89.598114
+      boat:
+        ==: org.bukkit.Location
+        world: Boat
+        x: 3872.3970239191835
+        y: -60.0625
+        z: 3982.230939493555
+        pitch: 42.749542
+        yaw: 152.71718
+  03c07e21-f1f0-3043-bd7b-7ffc5882ec45:
+    last-location:
+      world:
+        ==: org.bukkit.Location
+        world: world
+        x: -172.17236370215446
+        y: 108.75447349126995
+        z: 122.4615748549257
+        pitch: 29.699987
+        yaw: 96.93729
+      world_nether:
+        ==: org.bukkit.Location
+        world: world_nether
+        x: -9.222865438733214
+        y: 66.87633597911214
+        z: 2.3449128651412483
+        pitch: 19.34999
+        yaw: -32.550213
+  8c6a1ffc-f7c1-35fd-a279-67c878086be6:
+    last-location:
+      world:
+        ==: org.bukkit.Location
+        world: world
+        x: -161.25116616729647
+        y: 104.5
+        z: 136.04139532099236
+        pitch: 1.0499954
+        yaw: 93.74989
+  879f7104-50d8-338d-9906-c94fb3723fff:
+    last-location:
+      world:
+        ==: org.bukkit.Location
+        world: world
+        x: 4.709137612127437
+        y: -12.749026256102951
+        z: 5.516896822693768
+        pitch: 83.5429
+        yaw: -163.14122
+  fc79c3bb-f113-3efa-8b15-4ef20f7925cc:
+    last-location:
+      world:
+        ==: org.bukkit.Location
+        world: world
+        x: -137.9508132062244
+        y: 103.5
+        z: 116.80427270508424
+        pitch: 21.000002
+        yaw: 27.983612
+      end:
+        ==: org.bukkit.Location
+        world: End
+        x: 49.44337303996172
+        y: 60.0
+        z: 17.256920201813465
+        pitch: 5.2501974
+        yaw: 171.99213
+      cave:
+        ==: org.bukkit.Location
+        world: Cave
+        x: -368.4459545075952
+        y: -3.0
+        z: 209.63443805375937
+        pitch: 13.19978
+        yaw: 132.17162
+      mountains:
+        ==: org.bukkit.Location
+        world: Mountains
+        x: -7.041429223729501
+        y: 66.79673560066871
+        z: -23.677961814121897
+        pitch: 14.549696
+        yaw: -93.71768
+      world_nether:
+        ==: org.bukkit.Location
+        world: world_nether
+        x: -34.25703303994229
+        y: 100.0
+        z: 9.167850086687208
+        pitch: 42.44979
+        yaw: -98.66942
+      boat:
+        ==: org.bukkit.Location
+        world: Boat
+        x: 182.21311145169636
+        y: -57.841950146800485
+        z: 157.46410260835188
+        pitch: 17.9998
+        yaw: 52.426758
